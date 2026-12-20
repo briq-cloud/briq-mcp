@@ -47,6 +47,7 @@ Or install it as a plugin:
 | Claude (web, desktop, mobile) | [Connect from Claude's connector directory](https://claude.ai/directory/briq) |
 | VS Code (GitHub Copilot) | [briq in GitHub's MCP Registry](https://github.com/mcp/cloud.briq/briq), also in VS Code's MCP gallery |
 | Cursor | [briq in the Cursor Directory](https://cursor.directory/plugins/briq) |
+| Kiro | [Add to Kiro](https://kiro.dev/launch/mcp/add?name=briq&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.briq.cloud%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) |
 | Gemini CLI | `gemini extensions install https://github.com/briq-cloud/briq-mcp` |
 | Any other client | Steps per client: [briq.cloud/docs/setup/clients](https://briq.cloud/docs/setup/clients) |
 
